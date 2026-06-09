@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+    <head>
+        <title>my zoo</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: lightblue;
+                text-align: center;
+                padding: 20px;
+            }
+
+            h1 {
+                color: rgb(100, 98, 0);
+            }
+            #zoo {
+                border: 2px solid black;
+                padding: 20px;
+                margin: 20px auto;
+                width: 300px;
+                background-color: lightgray;
+            }
+
+            .zone{
+                margin: 10px 0;
+                font-size: 18px;
+                border: 1px solid black;
+                padding: 10px;
+                border-radius: 5px;
+                text-align: left;
+            }
+
+            
+                button {
+                    padding: 10px 20px;
+                    font-size: 16px;
+                    background-color: green;
+                    color: white;
+                    border: none;
+                    border-radius: 5px;
+                    cursor: pointer;
+                }
+            
+        </style>
+        <body>
+
+<h1> my zoo</h1>
+<p> use javascript and the dom to add animals to each cage </p>
+
+<div id="zoo">
+
+    <div class="zone">zone 1: <span id ="zone1"></span></div>
+    <div class="zone">zone 2: <span id ="zone2"></span></div>
+    <div class="zone">zone 3: <span id ="zone3"></span></div>
+    <div class="zone">total animals: 3 <span id="total"></span></div>
+</div>
+
+<br>
+<button onclick="openZoo()">Open Zoo</button>
+
+<script>
+    function openZoo() {
+        document.getElementById("zone1").innerHTML = "lions";
+        document.getElementById("zone2").innerHTML = "tiger";
+        document.getElementById("zone3").innerHTML = "elephant";
+        document.getElementById("zoo").style.backgroundColor = "green";
+        document.getElementById("zoo-status").innerHTML = document.title + " is open";
+    }
+
+    </script>
+
+
+        </body>
+    </head>
+</html>
